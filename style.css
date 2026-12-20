@@ -32,7 +32,7 @@ dt { margin-bottom: 0.35rem; font-weight: 700; } dd { margin: 0; color: var(--mu
 article { display: flex; flex-direction: column; }
 .side { display: contents; }
 .frame { order: -1; margin-bottom: 1.4rem; overflow: hidden; }
-.frame img { display: block; width: 100%; height: auto; }
+.frame img, .frame video { display: block; width: 100%; height: auto; }
 .sub { margin: 0.25rem 0 0.8rem; }
 article h3 + p:not(.sub) { margin-top: 0.6rem; }
 .links { display: flex; flex-wrap: wrap; gap: 0.2rem 1.3rem; margin: auto 0 0.9rem; font-weight: 600; }
@@ -60,7 +60,7 @@ nav { top: 1.9rem; border-radius: 99px; background: #fff; box-shadow: 0 6px 24px
 .button { border-radius: 99px; background: #ffd5dc; color: #5c0f2a; } .button:hover { background: #fff; }
 #about { text-align: center; } #about > p { margin-inline: auto; } .lead { font: 400 clamp(1.4rem, 2.7vw, 1.95rem)/1.45 "Playfair Display", Georgia, serif; } #about > h3, .group { text-align: center; }
 dl { gap: 0; border-block: 1px solid #ecd5da; } dl div { padding: 1.5rem 1.25rem; } dt { font: 500 1.15rem "Playfair Display", serif; }
-#projects, #research { gap: 3.5rem 2.25rem; } .frame { display: grid; place-items: center; aspect-ratio: 5 / 3; padding: 0 7%; border-radius: 1.4rem; background: #fbe3e7; } .frame:has(.art) { padding: 0; } .frame img:not(.art) { border-radius: 8px; box-shadow: 0 12px 30px rgb(92 15 42 / .2); }
+#projects, #research { gap: 3.5rem 2.25rem; } .frame { display: grid; place-items: center; aspect-ratio: 5 / 3; padding: 0 7%; border-radius: 1.4rem; background: #fbe3e7; } .frame:has(.art) { padding: 0; } .frame img:not(.art), .frame video { border-radius: 8px; box-shadow: 0 12px 30px rgb(92 15 42 / .2); }
 .stack li { border: 1px solid #ecd5da; border-radius: 99px; }
 .job { text-align: center; } #experience > h3 { text-align: center; }
 .posts { gap: 0 3rem; } .posts li { padding: 1.5rem 0; border-top: 1px solid #ecd5da; } .posts a { font-weight: 500; }
