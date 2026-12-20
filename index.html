@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haniya Akhtar – AI Engineer, Builder, Technical Writer</title>
+<meta name="description" content="AI graduate building with machine learning, language models and retrieval systems, and writing about how they work.">
+<meta property="og:title" content="Haniya Akhtar">
+<meta property="og:description" content="AI engineer, builder and technical writer.">
+<meta property="og:type" content="website">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%235c0f2a'/><path d='M10 8v16M22 8v16M10 16h12' stroke='%23ffd5dc' stroke-width='3'/></svg>">
+<link rel="preload" href="playfair-display-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <h1>Haniya Akhtar</h1>
+  <p class="role">AI engineer, builder, technical writer</p>
+  <p class="now">Cloud Infrastructure Services Trainee at Capgemini</p>
+  <p class="contact">
+    <a class="button" href="mailto:thehaniyaakhtar@gmail.com">Email me</a>
+    <a href="https://github.com/thehaniyaakhtar">GitHub</a>
+    <a href="https://in.linkedin.com/in/thehaniyaakhtar">LinkedIn</a>
+    <a href="https://peachywritesstuff.medium.com/">Medium</a>
+  </p>
+  <nav aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#research">Research</a>
+    <a href="#experience">Experience</a>
+    <a href="#writing">Writing</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section id="about">
+  <h2>About</h2>
+  <p class="lead">Hey! I'm an AI graduate with a curiosity for how intelligent systems work and how they can be turned into practical applications. I enjoy exploring machine learning, language models, retrieval architectures, and the ideas that make these systems tick.</p>
+  <p>I'm equally drawn to writing about technology, particularly finding ways to break down complex concepts and make them easier for a wider audience to understand. Whether it's building something, exploring a new idea, or putting my thoughts into words, I enjoy the process of learning and sharing along the way.</p>
+  <h3>Technologies I work with</h3>
+  <dl>
+    <div><dt>Programming &amp; Data</dt><dd>Python, Java, SQL</dd></div>
+    <div><dt>Machine Learning</dt><dd>PyTorch, Neural Networks, Deep Learning, Graph Neural Networks, Model Evaluation</dd></div>
+    <div><dt>LLM Engineering</dt><dd>Transformers, RAG, Embeddings, LangGraph, Agentic Systems, Memory Architectures</dd></div>
+    <div><dt>Tools &amp; Infrastructure</dt><dd>PostgreSQL, Qdrant, Neo4j, FastAPI, Docker, Git</dd></div>
+  </dl>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <article>
+    <div>
+    <h3>Recall-AI</h3>
+    <p class="sub">Long-term memory assistant</p>
+    <p>An AI assistant designed to retain useful information across conversations and retrieve it when needed. Recall-AI uses an LLM-based memory extraction pipeline, semantic embeddings, and persistent storage to build a searchable memory layer. A LangGraph workflow retrieves relevant memories and generates context-aware responses.</p>
+    <details>
+      <summary>System highlights</summary>
+      <ul>
+        <li>Automated memory extraction and importance-based selection</li>
+        <li>Semantic retrieval using Sentence Transformers and Qdrant</li>
+        <li>Persistent memory management with PostgreSQL</li>
+        <li>PDF and TXT document ingestion</li>
+        <li>LangGraph-based conversational workflow</li>
+      </ul>
+    </details>
+    </div>
+    <div class="side">
+      <div class="frame"><img src="images/recall.webp" width="800" height="427" loading="lazy" alt="Recall home screen with the heading Your thoughts, remembered"></div>
+      <p class="links">
+      <a href="https://long-term-memory-ai-assistant-production.up.railway.app/ui/">Live demo</a>
+      <a href="https://github.com/thehaniyaakhtar/Recall-AI">Source code</a>
+    </p>
+      <ul class="stack" aria-label="Built with"><li>Python</li><li>FastAPI</li><li>LangGraph</li><li>PostgreSQL</li><li>Qdrant</li><li>Sentence Transformers</li><li>Gemini</li><li>Railway</li></ul>
+    </div>
+  </article>
+
+  <article>
+    <div>
+    <h3>PulseStreamAI</h3>
+    <p class="sub">Real-time social media trend intelligence</p>
+    <p>A streaming analytics pipeline that simulates social media activity, processes incoming events, aggregates hashtag engagement over time windows, and forecasts emerging trends. The system combines event ingestion, feature engineering, time-series forecasting, and an interactive analytics dashboard.</p>
+    <details>
+      <summary>System highlights</summary>
+      <ul>
+        <li>Redis Streams producer-consumer architecture</li>
+        <li>Time-windowed hashtag engagement aggregation</li>
+        <li>Engagement and trend-score feature engineering</li>
+        <li>Prophet-based hashtag trend forecasting</li>
+        <li>Interactive Streamlit analytics dashboard</li>
+      </ul>
+    </details>
+    <p>Data source: simulated social media events rather than a live social media feed.</p>
+    </div>
+    <div class="side">
+      <div class="frame"><img src="images/pulsestream.webp" width="800" height="427" loading="lazy" alt="Trend dashboard showing top hashtag, forecast and anomaly counts"></div>
+      <p class="links">
+      <a href="https://pulsestreamai.streamlit.app/">Live demo</a>
+      <a href="https://github.com/thehaniyaakhtar/PulseStreamAI">Source code</a>
+    </p>
+      <ul class="stack" aria-label="Built with"><li>Python</li><li>Redis Streams</li><li>Docker</li><li>Pandas</li><li>NumPy</li><li>Prophet</li><li>Streamlit</li><li>Plotly</li></ul>
+    </div>
+  </article>
+
+  <article>
+    <div>
+    <h3>Havenly</h3>
+    <p class="sub">AI-assisted health insurance discovery and comparison</p>
+    <p>A health insurance discovery platform built around public Health Insurance Marketplace datasets. Users can explore plans, filter options by location and coverage type, compare premiums, and rank plans according to selected benefit preferences. A Gemini-powered conversational assistant provides additional help with insurance-related questions.</p>
+    <details>
+      <summary>System highlights</summary>
+      <ul>
+        <li>Processing and optimization of public insurance datasets</li>
+        <li>Location- and plan-type-based filtering</li>
+        <li>Coverage-preference matching and plan scoring</li>
+        <li>Premium aggregation and side-by-side comparison</li>
+        <li>Gemini-powered conversational assistance</li>
+      </ul>
+    </details>
+    </div>
+    <div class="side">
+      <div class="frame"><img src="images/havenly.webp" width="800" height="427" loading="lazy" alt="Havenly home screen with the line Not just policies, a plan that fits right"></div>
+      <p class="links">
+      <a href="https://havenly-9jzwuwesaf5w4nca7a4khs.streamlit.app/">Live demo</a>
+      <a href="https://github.com/thehaniyaakhtar/Havenly-Your-AI-Powered-Health-Insurance-Advisor">Source code</a>
+    </p>
+      <ul class="stack" aria-label="Built with"><li>Python</li><li>Streamlit</li><li>Pandas</li><li>Google Gemini API</li></ul>
+    </div>
+  </article>
+
+  <article>
+    <div>
+    <h3>VisionQA-AI</h3>
+    <p class="sub">Multimodal image understanding and semantic search</p>
+    <p>A computer vision application combining image captioning, visual question answering, and semantic image retrieval. The system integrates pretrained BLIP models for image understanding with CLIP embeddings and FAISS for similarity-based image search.</p>
+    <details>
+      <summary>System highlights</summary>
+      <ul>
+        <li>Image caption generation using BLIP</li>
+        <li>Visual question answering</li>
+        <li>Image embedding generation using CLIP</li>
+        <li>Similarity-based image retrieval with FAISS</li>
+        <li>Persistent vector index and FastAPI endpoints</li>
+      </ul>
+    </details>
+    </div>
+    <div class="side">
+      <div class="frame"><img class="art" src="images/visionqa.svg" width="400" height="214" loading="lazy" alt="Illustration of a photo with a question bubble"></div>
+      <p class="links">
+      <a href="https://github.com/thehaniyaakhtar/VIsionQA-AI">Source code</a>
+    </p>
+      <ul class="stack" aria-label="Built with"><li>Python</li><li>FastAPI</li><li>PyTorch</li><li>Hugging Face Transformers</li><li>BLIP</li><li>CLIP</li><li>FAISS</li></ul>
+    </div>
+  </article>
+
+  <h3 class="group">Some side quests</h3>
+
+  <article>
+    <div>
+    <h4>Semantic Space</h4>
+    <p>An interactive NLP platform that visualises word embeddings and explores semantic relationships through similarity analysis, word analogies, clustering, and 3D visualisations. It compares static and contextual representations to make concepts in language modelling more intuitive.</p>
+    </div>
+    <div class="side">
+      <div class="frame"><img src="images/semantic-space.webp" width="800" height="427" loading="lazy" alt="Semantic Space home screen with vocabulary and vector dimension counts"></div>
+      <p class="links">
+      <a href="https://thehaniyaakhtar-semanticspace-app-2gltac.streamlit.app/">Live demo</a>
+      <a href="https://github.com/thehaniyaakhtar/SemanticSpace">Source code</a>
+    </p>
+      <ul class="stack" aria-label="Built with"><li>Python</li><li>Streamlit</li><li>Plotly</li><li>Scikit-learn</li><li>PyTorch</li><li>BERT</li></ul>
+    </div>
+  </article>
+
+  <article>
+    <div>
+    <h4>AI Audio Restoration Studio</h4>
+    <p>An audio-processing application combining noise reduction, speech transcription, signal visualization, and automated reporting. It uses an audio enhancement pipeline, Whisper transcription, waveform and spectrogram analysis, and AI-generated textual assessments.</p>
+    </div>
+    <div class="side">
+      <div class="frame"><img class="art" src="images/audio.svg" width="400" height="214" loading="lazy" alt="Illustration of a noisy sound wave becoming smooth"></div>
+      <p class="links">
+      <a href="https://audio-restoration-studio.onrender.com/">Live demo</a>
+      <a href="https://github.com/thehaniyaakhtar/AI-Audio-Restoration-Studio">Source code</a>
+    </p>
+      <ul class="stack" aria-label="Built with"><li>Python</li><li>FastAPI</li><li>Librosa</li><li>Noisereduce</li><li>Whisper</li><li>Gemini</li><li>NumPy</li><li>Matplotlib</li></ul>
+    </div>
+  </article>
+
+  <article>
+    <div>
+    <h4>LLM Powered Book Discovery Engine with Contextual User Modeling</h4>
+    <p>An LLM-powered book discovery application exploring contextual search and emotion-aware recommendations through semantic representations.</p>
+    </div>
+    <div class="side">
+      <div class="frame"><img class="art" src="images/books.svg" width="400" height="214" loading="lazy" alt="Illustration of a bookshelf with one book leaning out"></div>
+      <p class="links">
+      <a href="https://github.com/thehaniyaakhtar/LLM-Powered-Book-Discovery-Engine-with-Contextual-User-Modeling">Source code</a>
+    </p>
+      <ul class="stack" aria-label="Built with"><li>Python</li><li>Hugging Face Embeddings</li><li>FAISS</li><li>Gradio</li></ul>
+    </div>
+  </article>
+</section>
+
+<section id="research">
+  <h2>Research</h2>
+
+  <article>
+    <div>
+    <h3>Industrial Machine Maintenance and Monitoring</h3>
+    <p class="sub">IEEE publication, International Conference on Future Technologies (ICFT), 2025</p>
+    <p>Research contribution to an industry-oriented project on industrial machine maintenance and monitoring. I was involved in the research, implementation, and development work associated with the project, contributing to its technical investigation and overall execution.</p>
+    <p class="muted">DOI: 10.1109/ICFT66708.2025.11336695</p>
+    </div>
+    <div class="side">
+      <div class="frame"><img class="art" src="images/machine.svg" width="400" height="214" loading="lazy" alt="Illustration of a gear with a sensor reading"></div>
+      <p class="links"><a href="https://doi.org/10.1109/ICFT66708.2025.11336695">Read the publication</a></p>
+    </div>
+  </article>
+
+  <article>
+    <div>
+    <h3>Self-Optimizing Power Grid for Fraud Detection and Load Balancing</h3>
+    <p>A research-oriented framework investigating how machine learning and synthetic smart-meter data can support electricity fraud detection and urban grid management. The project explores statistical data generation, supervised fraud classification, and a custom reinforcement-learning environment for simulated load-balancing experiments.</p>
+    <details>
+      <summary>Research highlights</summary>
+      <ul>
+        <li>Gaussian Copula and CopulaGAN synthetic-data comparison</li>
+        <li>Supervised electricity fraud classification</li>
+        <li>Custom Gymnasium environment for simulated load-balancing experiments</li>
+        <li>Mumbai-inspired urban grid simulation</li>
+        <li>Evaluation of synthetic data quality and fraud-detection performance</li>
+      </ul>
+    </details>
+    <p>Scope: simulation-based experiments using synthetic data; not validated on live utility infrastructure.</p>
+    </div>
+    <div class="side">
+      <div class="frame"><img class="art" src="images/grid.svg" width="400" height="214" loading="lazy" alt="Illustration of a power network with one point flagged"></div>
+      <p class="links"><a href="https://github.com/thehaniyaakhtar/Self-Optimizing-Power-Grid-AI-for-Real-Time-Energy-Fraud-Detection-and-Load-Balancing">Source code</a></p>
+      <ul class="stack" aria-label="Built with"><li>Python</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li><li>Gymnasium</li><li>Flask</li><li>SQLite</li></ul>
+    </div>
+  </article>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="job">
+    <h3>Cloud Infrastructure Services Trainee</h3>
+    <p>Capgemini</p>
+    <p class="muted">Sept 2026 – Present</p>
+  </div>
+  <h3>Certifications</h3>
+  <ul class="plain">
+    <li>Google Advanced Data Analytics Professional Certificate <span class="muted">Google</span></li>
+    <li>IBM Data Science Professional Certificate <span class="muted">IBM</span></li>
+    <li>AWS Academy Cloud Foundations <span class="muted">Amazon Web Services</span></li>
+    <li>AWS Academy Data Engineering <span class="muted">Amazon Web Services</span></li>
+    <li>Generative AI with Diffusion Models <span class="muted">NVIDIA</span></li>
+    <li>Juniper Networks Certified Associate (JNCIA-Junos) <span class="muted">Juniper Networks</span></li>
+    <li>PCAP: Programming Essentials in Python <span class="muted">Cisco Networking Academy</span></li>
+  </ul>
+</section>
+
+<section id="writing">
+  <h2>Writing</h2>
+  <ul class="plain posts">
+    <li>
+      <a href="https://peachywritesstuff.medium.com/the-architecture-of-memory-6592f69d4ba8">The Architecture of Memory</a>
+      <p>A deep dive into the architecture of AI memory, exploring how intelligent systems can retain, organise, and retrieve information.</p>
+    </li>
+    <li>
+      <a href="https://peachywritesstuff.medium.com/snakes-and-transformers-bc0370517e26">Snakes and Transformers</a>
+      <p>An accessible exploration of attention, memory, and the architectural ideas behind modern sequence models.</p>
+    </li>
+    <li>
+      <a href="https://peachywritesstuff.medium.com/source-rag-trust-me-bro-6f80aff2a7a2">“Source?” RAG: “Trust me, bro”</a>
+      <p>An exploration of why retrieval-augmented generation systems can still hallucinate, despite retrieving external information.</p>
+    </li>
+    <li>
+      <a href="https://peachywritesstuff.medium.com/broadcasting-numpys-cloud-of-delusion-972be9762de6">Broadcasting: NumPy’s Cloud of Delusion</a>
+      <p>A playful explanation of NumPy broadcasting and how array operations work across different shapes.</p>
+    </li>
+    <li>
+      <a href="https://peachywritesstuff.medium.com/a-trip-to-transformer-ville-c998c132cfee">A Trip to Transformer Ville!</a>
+      <p>A beginner-friendly journey through the components and mechanics of Transformer architecture.</p>
+    </li>
+    <li>
+      <a href="https://peachywritesstuff.medium.com/the-1000th-article-about-attention-is-all-you-need-957a9fc2d1f2">The 1000th Article About ‘Attention Is All You Need’</a>
+      <p>Revisiting the foundational Transformer paper and breaking down its central ideas in an approachable way.</p>
+    </li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Open to conversations, collaborations, and opportunities in AI and machine learning. For professional enquiries, feel free to reach out.</p>
+  <p><a class="button" href="mailto:thehaniyaakhtar@gmail.com">thehaniyaakhtar@gmail.com</a></p>
+</section>
+
+</main>
+</body>
+</html>
